@@ -1,0 +1,8 @@
+{
+  "versioningMode": "LockStep",
+  "tagFormat": "v{version}",
+  "exclude": [
+    "**/*.Tests.csproj",
+    "**/*.Tests.*.csproj"
+  ]
+}

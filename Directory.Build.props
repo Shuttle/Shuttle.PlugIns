@@ -1,0 +1,25 @@
+<Project>
+
+  <!--
+    Shared build settings for every project in the Shuttle.Plugins repository.
+    Project files only declare what is specific to them (Description, Version, PackageTags, references).
+  -->
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Authors>Eben Roux</Authors>
+    <Company>Shuttle</Company>
+    <Copyright>Copyright (c) 2026, Eben Roux</Copyright>
+    <PackageIcon>logo.png</PackageIcon>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseExpression>BSD-3-Clause</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/Shuttle/Shuttle.PlugIns</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Shuttle/Shuttle.PlugIns.git</RepositoryUrl>
+  </PropertyGroup>
+
+</Project>

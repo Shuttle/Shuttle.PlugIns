@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="get-plugin.ps1" />
+    <File Path="LICENSE" />
+    <File Path="packager.json" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Shuttle.Plugins.Tests.Contracts/Shuttle.Plugins.Tests.Contracts.csproj" />
+    <Project Path="Shuttle.Plugins.Tests.Sqlite/Shuttle.Plugins.Tests.Sqlite.csproj" />
+    <Project Path="Shuttle.Plugins.Tests/Shuttle.Plugins.Tests.csproj" />
+  </Folder>
+  <Project Path="Shuttle.Plugins/Shuttle.Plugins.csproj" />
+</Solution>

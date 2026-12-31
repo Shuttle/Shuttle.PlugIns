@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Has both managed and native dependencies, which the application does not have. -->
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.15" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Shuttle.Plugins\Shuttle.Plugins.csproj" />
+    <ProjectReference Include="..\Shuttle.Plugins.Tests.Contracts\Shuttle.Plugins.Tests.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>
